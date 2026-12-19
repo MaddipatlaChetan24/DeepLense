@@ -12,6 +12,9 @@ import os
 import random
 from typing import Optional, Tuple, Union
 
+T = 1000
+EMBED_DIM = 128
+DEVICE = 'cuda' if torch.cuda.is_available() else 'cpu'
 
 
 def cosine_beta_schedule(timesteps, s=0.008):
